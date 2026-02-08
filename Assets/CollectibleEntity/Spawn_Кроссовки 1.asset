@@ -1,0 +1,418 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cdd8ff411d8b254a908d407f21906f1, type: 3}
+  m_Name: "Spawn_\u041A\u0440\u043E\u0441\u0441\u043E\u0432\u043A\u0438 1"
+  m_EditorClassIdentifier: Assembly-CSharp::CollectibleSpawnCollection
+  sourceCollection: {fileID: 11400000, guid: 521cbe469bf61d94b8175dece04b15d2, type: 2}
+  items:
+  - name: Sneaky Toes
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 25
+    profitability: 1
+    rarity: 5
+    systemID: 0
+  - name: Gumsole Classic
+    sprite: {fileID: 0}
+    model: {fileID: 2997500996670734663, guid: 200b8e246bc84554a996c3d57f05708b, type: 3}
+    amount: 50
+    profitability: 2
+    rarity: 6
+    systemID: 1
+  - name: Canvas Cruiser
+    sprite: {fileID: 0}
+    model: {fileID: 4078664498535174541, guid: 7c879cd2a27e3d14994ce8ef86e620c2, type: 3}
+    amount: 100
+    profitability: 4
+    rarity: 8
+    systemID: 2
+  - name: Stripe Runner
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 250
+    profitability: 9
+    rarity: 10
+    systemID: 3
+  - name: Vulcan Vibes
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 500
+    profitability: 15
+    rarity: 12
+    systemID: 4
+  - name: Retro HighTop
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 750
+    profitability: 22
+    rarity: 14
+    systemID: 5
+  - name: Court Casuals
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 1000
+    profitability: 28
+    rarity: 16
+    systemID: 6
+  - name: Sunset Slip-Ons
+    sprite: {fileID: 0}
+    model: {fileID: 7198636037900835857, guid: 7875e0b2b4bde4b4999a56a96f0a118e, type: 3}
+    amount: 1500
+    profitability: 40
+    rarity: 18
+    systemID: 7
+  - name: Suede Skate
+    sprite: {fileID: 0}
+    model: {fileID: 7266906413406808657, guid: e98e924ee62b7e940825aad16fed6f9d, type: 3}
+    amount: 2000
+    profitability: 55
+    rarity: 20
+    systemID: 8
+  - name: Campus Cruisers
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 3000
+    profitability: 75
+    rarity: 22
+    systemID: 9
+  - name: Digi Kicks
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 5000
+    profitability: 120
+    rarity: 30
+    systemID: 10
+  - name: Turbo Trainers
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 7500
+    profitability: 180
+    rarity: 35
+    systemID: 11
+  - name: Zebra Strides
+    sprite: {fileID: 0}
+    model: {fileID: 1357874239722954254, guid: 95552fefd2b9d9a4089839c18e29d10c, type: 3}
+    amount: 10000
+    profitability: 230
+    rarity: 40
+    systemID: 12
+  - name: Neon Racers
+    sprite: {fileID: 0}
+    model: {fileID: 3091283643019227546, guid: a3aac4f2b750bee40ae288cbbd470845, type: 3}
+    amount: 15000
+    profitability: 320
+    rarity: 45
+    systemID: 13
+  - name: Urban Flex
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 20000
+    profitability: 420
+    rarity: 50
+    systemID: 14
+  - name: Bubble Boost
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 30000
+    profitability: 600
+    rarity: 60
+    systemID: 15
+  - name: Court Conqueror
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 45000
+    profitability: 850
+    rarity: 70
+    systemID: 16
+  - name: Mesh Masters
+    sprite: {fileID: 0}
+    model: {fileID: 3916371079765215776, guid: d1d5bb6bedb84b043b914148d6aa6c68, type: 3}
+    amount: 60000
+    profitability: 1100
+    rarity: 80
+    systemID: 17
+  - name: Skyline Steps
+    sprite: {fileID: 0}
+    model: {fileID: 6979545473208304570, guid: b61726b6f01aadb46b3d3d2af999c563, type: 3}
+    amount: 80000
+    profitability: 1500
+    rarity: 90
+    systemID: 18
+  - name: Solar Soles
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 110000
+    profitability: 2000
+    rarity: 100
+    systemID: 19
+  - name: Cosmic Glide
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 150000
+    profitability: 2700
+    rarity: 150
+    systemID: 20
+  - name: Lunar Legends
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 220000
+    profitability: 3600
+    rarity: 180
+    systemID: 21
+  - name: Galaxy Jumpers
+    sprite: {fileID: 0}
+    model: {fileID: 3138178768175140934, guid: 140d3ef582ed6c149b7e46a32bfe0be2, type: 3}
+    amount: 300000
+    profitability: 4800
+    rarity: 220
+    systemID: 22
+  - name: Phantom Striders
+    sprite: {fileID: 0}
+    model: {fileID: 1457328303354087747, guid: 47b3f92c524232042a44030de75b6014, type: 3}
+    amount: 420000
+    profitability: 6200
+    rarity: 260
+    systemID: 23
+  - name: Turbo Triad
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 600000
+    profitability: 8500
+    rarity: 300
+    systemID: 24
+  - name: Beast Boost
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 850000
+    profitability: 11500
+    rarity: 350
+    systemID: 25
+  - name: Volt Vortex
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 1200000
+    profitability: 15000
+    rarity: 420
+    systemID: 26
+  - name: Ripstop Racers
+    sprite: {fileID: 0}
+    model: {fileID: 4192770485932740757, guid: 163d51aae9202ae4abfc5c931df1ccc0, type: 3}
+    amount: 1700000
+    profitability: 20000
+    rarity: 500
+    systemID: 27
+  - name: Hyper Herders
+    sprite: {fileID: 0}
+    model: {fileID: 8373234603167076061, guid: 56302a91a2939ea488cfc2cfa965000e, type: 3}
+    amount: 2400000
+    profitability: 27000
+    rarity: 600
+    systemID: 28
+  - name: Aero Apex
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 3500000
+    profitability: 36000
+    rarity: 750
+    systemID: 29
+  - name: Ruby Runners
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 5000000
+    profitability: 50000
+    rarity: 900
+    systemID: 30
+  - name: Golden Soles
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 7500000
+    profitability: 70000
+    rarity: 1100
+    systemID: 31
+  - name: Chrome Chasers
+    sprite: {fileID: 0}
+    model: {fileID: 6211317505655526946, guid: c0634482071d42246816fe888dc300e2, type: 3}
+    amount: 11000000
+    profitability: 95000
+    rarity: 1400
+    systemID: 32
+  - name: Platinum Paces
+    sprite: {fileID: 0}
+    model: {fileID: 8275845491119387940, guid: 077546a41914dad4ab42ef4698d6eae5, type: 3}
+    amount: 16000000
+    profitability: 130000
+    rarity: 1800
+    systemID: 33
+  - name: Velvet Vanguards
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 23000000
+    profitability: 180000
+    rarity: 2300
+    systemID: 34
+  - name: Infrared Impacts
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 35000000
+    profitability: 260000
+    rarity: 3000
+    systemID: 35
+  - name: Stardust Strides
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 50000000
+    profitability: 360000
+    rarity: 4000
+    systemID: 36
+  - name: Neon Nomads
+    sprite: {fileID: 0}
+    model: {fileID: 9129366161092524492, guid: 97dc8c847ec2a6f45b4786966f657e6c, type: 3}
+    amount: 75000000
+    profitability: 500000
+    rarity: 5500
+    systemID: 37
+  - name: Lunar Luxes
+    sprite: {fileID: 0}
+    model: {fileID: 6291367111975542800, guid: e58dd5064c3585849863aa64c953d760, type: 3}
+    amount: 110000000
+    profitability: 720000
+    rarity: 7500
+    systemID: 38
+  - name: Eclipse Elevens
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 160000000
+    profitability: 1000000
+    rarity: 10000
+    systemID: 39
+  - name: Solar Seraphs
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 220000000
+    profitability: 1400000
+    rarity: 15000
+    systemID: 40
+  - name: Thunder Titans
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 300000000
+    profitability: 1900000
+    rarity: 20000
+    systemID: 41
+  - name: Cosmic Commanders
+    sprite: {fileID: 0}
+    model: {fileID: 2736694996715732207, guid: 4b43830a228c1204b81a0b9465a2589a, type: 3}
+    amount: 380000000
+    profitability: 2400000
+    rarity: 28000
+    systemID: 42
+  - name: Phantom Flyers
+    sprite: {fileID: 0}
+    model: {fileID: 3766106070807340845, guid: 111f276b30035c44e8ca7058290193c4, type: 3}
+    amount: 450000000
+    profitability: 2900000
+    rarity: 40000
+    systemID: 43
+  - name: Nebula Nomads
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 500000000
+    profitability: 3300000
+    rarity: 55000
+    systemID: 44
+  - name: Diamond Drifters
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 525000000
+    profitability: 3800000
+    rarity: 75000
+    systemID: 45
+  - name: Aurora Arcanes
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 540000000
+    profitability: 4200000
+    rarity: 100000
+    systemID: 46
+  - name: Dragon Loops
+    sprite: {fileID: 0}
+    model: {fileID: 8163076680837210140, guid: f1acb87983abc7e41ab40cb3ca807065, type: 3}
+    amount: 545000000
+    profitability: 4600000
+    rarity: 150000
+    systemID: 47
+  - name: OG Grails
+    sprite: {fileID: 0}
+    model: {fileID: 2063231282885818509, guid: 8e4b66247d85bb04985657780a82eac3, type: 3}
+    amount: 548000000
+    profitability: 5000000
+    rarity: 250000
+    systemID: 48
+  - name: Celestial Kicks
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 550000000
+    profitability: 5500000
+    rarity: 500000
+    systemID: 49
+  cumulativeBorders:
+  - 0.1676770211390937
+  - 0.3074078720883384
+  - 0.41220601030027193
+  - 0.49604452086981876
+  - 0.5659099463444411
+  - 0.6257945967512603
+  - 0.6781936658572271
+  - 0.724770616173642
+  - 0.7666898714584155
+  - 0.804798285353664
+  - 0.832744455543513
+  - 0.8566983157062407
+  - 0.8776579433486273
+  - 0.8962887234751933
+  - 0.9130564255891026
+  - 0.9270295106840271
+  - 0.9390064407653909
+  - 0.9494862545865842
+  - 0.9588016446498672
+  - 0.9671854957068219
+  - 0.9727747297447916
+  - 0.9774324247764331
+  - 0.9812432661659579
+  - 0.9844678242647866
+  - 0.9872624412837715
+  - 0.9896578273000443
+  - 0.9916539823136049
+  - 0.9933307525249958
+  - 0.9947280610344883
+  - 0.9958459078420823
+  - 0.9967774468484105
+  - 0.9975396151263155
+  - 0.9981384616303837
+  - 0.9986042311335478
+  - 0.9989687463968937
+  - 0.9992482080987922
+  - 0.9994578043752161
+  - 0.9996102380307972
+  - 0.9997220227115565
+  - 0.9998058612221261
+  - 0.9998617535625058
+  - 0.9999036728177906
+  - 0.999933615142994
+  - 0.9999545747706363
+  - 0.9999698181361945
+  - 0.9999809966042704
+  - 0.9999893804553274
+  - 0.9999949696893653
+  - 0.9999983232297881
+  - 0.9999999999999994
+  selectedSystemIDs: 

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cdd8ff411d8b254a908d407f21906f1, type: 3}
+  m_Name: "Spawn_\u041A\u0440\u043E\u0441\u0441\u043E\u0432\u043A\u0438"
+  m_EditorClassIdentifier: Assembly-CSharp::CollectibleSpawnCollection
+  sourceCollection: {fileID: 11400000, guid: 79b22f38ca8652142b6425b165ea216a, type: 2}
+  items:
+  - name: Sneaky Toes
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 25
+    profitability: 1
+    rarity: 5
+    systemID: 0
+  - name: Gumsole Classic
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 50
+    profitability: 2
+    rarity: 6
+    systemID: 1
+  - name: Canvas Cruiser
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 100
+    profitability: 4
+    rarity: 31
+    systemID: 2
+  - name: "\u0445\u0437"
+    sprite: {fileID: 0}
+    model: {fileID: 4765971207770628303, guid: 1c0cb04bf6a5bf9458e03e59a58ea7ff, type: 3}
+    amount: 2000
+    profitability: 80
+    rarity: 100
+    systemID: 3
+  cumulativeBorders:
+  - 0.48908756245069684
+  - 0.8966605311596108
+  - 0.9755456218774651
+  - 0.9999999999999999
