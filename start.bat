@@ -7,35 +7,7 @@ echo Репозиторий: https://github.com/NikAlexx/unity_steal_sneakers
 echo =================================================
 echo.
 echo [1/6] Скачиваем стандартный .gitignore для Unity...
-powershell -Command "try { Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/github/gitignore/main/Unity.gitignore' -OutFile '.gitignore' -ErrorAction Stop } catch { exit 1 }" 2>nul
-if exist .gitignore (
-    echo     .gitignore успешно скачан.
-) else (
-    echo.
-    echo     ОШИБКА: Не удалось скачать .gitignore автоматически.
-    echo     Возможные причины:
-    echo     - Нет интернета
-    echo     - PowerShell заблокирован (ExecutionPolicy)
-    echo     - Антивирус/файрвол блокирует
-    echo.
-    echo     Ручное решение:
-    echo     1. Перейди по ссылке: https://github.com/github/gitignore/blob/main/Unity.gitignore
-    echo     2. Нажми Raw ^> Сохрани как .gitignore в папку проекта
-    echo     3. Запусти этот батник заново (или продолжи вручную ниже)
-    echo.
-    pause
-    goto manual_continue
-)
 
-echo.
-echo [2/6] Добавляем свои игноры (ZIP-билды и архивы)...
-echo. >> .gitignore
-echo # Custom ignores for your builds >> .gitignore
-echo build_*.zip >> .gitignore
-echo *.7z >> .gitignore
-echo *.log >> .gitignore
-
-:manual_continue
 echo.
 echo [3/6] Инициализируем git (если ещё не сделано)...
 git init
